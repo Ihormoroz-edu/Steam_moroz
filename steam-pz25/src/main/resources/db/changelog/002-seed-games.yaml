@@ -1,0 +1,227 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-games
+      author: steam
+      changes:
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: title, value: "The Witcher 3: Wild Hunt" }
+              - column: { name: developer, value: "CD Projekt Red" }
+              - column: { name: price, valueNumeric: 39.99 }
+              - column: { name: release_year, valueNumeric: 2015 }
+              - column: { name: cover_url, value: "/covers/witcher3.jpg" }
+              - column: { name: description, value: "Рольова гра з відкритим світом про відьмака Геральта." }
+              - column: { name: genre, value: "RPG" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: title, value: "Hades" }
+              - column: { name: developer, value: "Supergiant Games" }
+              - column: { name: price, valueNumeric: 24.99 }
+              - column: { name: release_year, valueNumeric: 2020 }
+              - column: { name: cover_url, value: "/covers/hades.jpg" }
+              - column: { name: description, value: "Рогалик, у якому син Аїда намагається вибратися з підземного світу." }
+              - column: { name: genre, value: "Roguelike" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: title, value: "Portal 2" }
+              - column: { name: developer, value: "Valve" }
+              - column: { name: price, valueNumeric: 9.99 }
+              - column: { name: release_year, valueNumeric: 2011 }
+              - column: { name: cover_url, value: "/covers/portal2.jpg" }
+              - column: { name: description, value: "Головоломка від першої особи з порталами та фізикою." }
+              - column: { name: genre, value: "Puzzle" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: title, value: "Stardew Valley" }
+              - column: { name: developer, value: "ConcernedApe" }
+              - column: { name: price, valueNumeric: 14.99 }
+              - column: { name: release_year, valueNumeric: 2016 }
+              - column: { name: cover_url, value: "/covers/stardew.jpg" }
+              - column: { name: description, value: "Симулятор ферми з рибалкою, шахтами та знайомствами." }
+              - column: { name: genre, value: "Simulation" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: title, value: "Celeste" }
+              - column: { name: developer, value: "Maddy Makes Games" }
+              - column: { name: price, valueNumeric: 19.99 }
+              - column: { name: release_year, valueNumeric: 2018 }
+              - column: { name: cover_url, value: "/covers/celeste.jpg" }
+              - column: { name: description, value: "Складний платформер про підйом на гору." }
+              - column: { name: genre, value: "Platformer" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: title, value: "Hollow Knight" }
+              - column: { name: developer, value: "Team Cherry" }
+              - column: { name: price, valueNumeric: 14.99 }
+              - column: { name: release_year, valueNumeric: 2017 }
+              - column: { name: cover_url, value: "/covers/hollow-knight.jpg" }
+              - column: { name: description, value: "Пригодницький екшен у підземному королівстві комах." }
+              - column: { name: genre, value: "Metroidvania" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: title, value: "Cyberpunk 2077" }
+              - column: { name: developer, value: "CD Projekt Red" }
+              - column: { name: price, valueNumeric: 59.99 }
+              - column: { name: release_year, valueNumeric: 2020 }
+              - column: { name: cover_url, value: "/covers/cyberpunk.jpg" }
+              - column: { name: description, value: "Футуристична RPG у мегаполісі Найт-Сіті." }
+              - column: { name: genre, value: "RPG" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: title, value: "Elden Ring" }
+              - column: { name: developer, value: "FromSoftware" }
+              - column: { name: price, valueNumeric: 59.99 }
+              - column: { name: release_year, valueNumeric: 2022 }
+              - column: { name: cover_url, value: "/covers/elden-ring.jpg" }
+              - column: { name: description, value: "Темна фентезійна Action RPG з відкритим світом." }
+              - column: { name: genre, value: "RPG" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: title, value: "Baldur's Gate 3" }
+              - column: { name: developer, value: "Larian Studios" }
+              - column: { name: price, valueNumeric: 59.99 }
+              - column: { name: release_year, valueNumeric: 2023 }
+              - column: { name: cover_url, value: "/covers/bg3.jpg" }
+              - column: { name: description, value: "Партійна рольова гра за правилами D&D." }
+              - column: { name: genre, value: "RPG" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: title, value: "Disco Elysium" }
+              - column: { name: developer, value: "ZA/UM" }
+              - column: { name: price, valueNumeric: 19.99 }
+              - column: { name: release_year, valueNumeric: 2019 }
+              - column: { name: cover_url, value: "/covers/disco-elysium.jpg" }
+              - column: { name: description, value: "Детективна рольова гра з глибокими діалогами." }
+              - column: { name: genre, value: "RPG" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 11 }
+              - column: { name: title, value: "Dead Cells" }
+              - column: { name: developer, value: "Motion Twin" }
+              - column: { name: price, valueNumeric: 24.99 }
+              - column: { name: release_year, valueNumeric: 2018 }
+              - column: { name: cover_url, value: "/covers/dead-cells.jpg" }
+              - column: { name: description, value: "Динамічний рогалик із елементами метроїдванії." }
+              - column: { name: genre, value: "Roguelike" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 12 }
+              - column: { name: title, value: "Slay the Spire" }
+              - column: { name: developer, value: "Mega Crit" }
+              - column: { name: price, valueNumeric: 24.99 }
+              - column: { name: release_year, valueNumeric: 2019 }
+              - column: { name: cover_url, value: "/covers/slay-the-spire.jpg" }
+              - column: { name: description, value: "Картковий рогалик із побудовою колоди." }
+              - column: { name: genre, value: "Roguelike" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 13 }
+              - column: { name: title, value: "Factorio" }
+              - column: { name: developer, value: "Wube Software" }
+              - column: { name: price, valueNumeric: 35.00 }
+              - column: { name: release_year, valueNumeric: 2020 }
+              - column: { name: cover_url, value: "/covers/factorio.jpg" }
+              - column: { name: description, value: "Симулятор будівництва й автоматизації заводів." }
+              - column: { name: genre, value: "Simulation" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 14 }
+              - column: { name: title, value: "Cities: Skylines" }
+              - column: { name: developer, value: "Colossal Order" }
+              - column: { name: price, valueNumeric: 29.99 }
+              - column: { name: release_year, valueNumeric: 2015 }
+              - column: { name: cover_url, value: "/covers/cities-skylines.jpg" }
+              - column: { name: description, value: "Містобудівний симулятор із керуванням інфраструктурою." }
+              - column: { name: genre, value: "Simulation" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 15 }
+              - column: { name: title, value: "Terraria" }
+              - column: { name: developer, value: "Re-Logic" }
+              - column: { name: price, valueNumeric: 9.99 }
+              - column: { name: release_year, valueNumeric: 2011 }
+              - column: { name: cover_url, value: "/covers/terraria.jpg" }
+              - column: { name: description, value: "2D-пісочниця з крафтом, дослідженням і босами." }
+              - column: { name: genre, value: "Sandbox" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 16 }
+              - column: { name: title, value: "Half-Life 2" }
+              - column: { name: developer, value: "Valve" }
+              - column: { name: price, valueNumeric: 9.99 }
+              - column: { name: release_year, valueNumeric: 2004 }
+              - column: { name: cover_url, value: "/covers/hl2.jpg" }
+              - column: { name: description, value: "Класичний науково-фантастичний шутер від першої особи." }
+              - column: { name: genre, value: "Shooter" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 17 }
+              - column: { name: title, value: "DOOM Eternal" }
+              - column: { name: developer, value: "id Software" }
+              - column: { name: price, valueNumeric: 39.99 }
+              - column: { name: release_year, valueNumeric: 2020 }
+              - column: { name: cover_url, value: "/covers/doom-eternal.jpg" }
+              - column: { name: description, value: "Наддинамічний шутер проти орд демонів." }
+              - column: { name: genre, value: "Shooter" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 18 }
+              - column: { name: title, value: "Civilization VI" }
+              - column: { name: developer, value: "Firaxis Games" }
+              - column: { name: price, valueNumeric: 29.99 }
+              - column: { name: release_year, valueNumeric: 2016 }
+              - column: { name: cover_url, value: "/covers/civ6.jpg" }
+              - column: { name: description, value: "Покрокова глобальна стратегія розвитку цивілізації." }
+              - column: { name: genre, value: "Strategy" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 19 }
+              - column: { name: title, value: "Ori and the Will of the Wisps" }
+              - column: { name: developer, value: "Moon Studios" }
+              - column: { name: price, valueNumeric: 29.99 }
+              - column: { name: release_year, valueNumeric: 2020 }
+              - column: { name: cover_url, value: "/covers/ori.jpg" }
+              - column: { name: description, value: "Мальовничий платформер-метроїдванія." }
+              - column: { name: genre, value: "Metroidvania" }
+        - insert:
+            tableName: games
+            columns:
+              - column: { name: id, valueNumeric: 20 }
+              - column: { name: title, value: "The Talos Principle" }
+              - column: { name: developer, value: "Croteam" }
+              - column: { name: price, valueNumeric: 14.99 }
+              - column: { name: release_year, valueNumeric: 2014 }
+              - column: { name: cover_url, value: "/covers/talos.jpg" }
+              - column: { name: description, value: "Філософська головоломка від першої особи." }
+              - column: { name: genre, value: "Puzzle" }
+        - sql:
+            sql: SELECT setval(pg_get_serial_sequence('games', 'id'), (SELECT COALESCE(MAX(id), 1) FROM games));

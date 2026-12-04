@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: steam-pz25-db
+    environment:
+      POSTGRES_DB: steam
+      POSTGRES_USER: steam
+      POSTGRES_PASSWORD: steam
+    ports:
+      - "5432:5432"
+    volumes:
+      - steam_pz25_pgdata:/var/lib/postgresql/data
+
+volumes:
+  steam_pz25_pgdata:

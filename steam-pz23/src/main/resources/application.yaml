@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: steam-pz23
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/steam}
+    username: ${DB_USER:steam}
+    password: ${DB_PASSWORD:steam}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml

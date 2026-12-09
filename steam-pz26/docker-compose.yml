@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: steam-pz26-db
+    environment:
+      POSTGRES_DB: steam
+      POSTGRES_USER: steam
+      POSTGRES_PASSWORD: steam
+    ports:
+      - "5432:5432"
+    volumes:
+      - steam_pz26_pgdata:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:7
+    container_name: steam-pz26-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - steam_pz26_mongodata:/data/db
+
+volumes:
+  steam_pz26_pgdata:
+  steam_pz26_mongodata:

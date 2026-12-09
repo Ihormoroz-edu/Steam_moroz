@@ -1,0 +1,23 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-create-games-budget-view
+      author: steam
+      changes:
+        - createView:
+            viewName: games_budget
+            replaceIfExists: true
+            selectQuery: SELECT * FROM games WHERE price <= 20.00
+
+  - changeSet:
+      id: 004-create-count-games-by-genre-function
+      author: steam
+      changes:
+        - sql:
+            splitStatements: false
+            sql: |
+              CREATE OR REPLACE FUNCTION count_games_by_genre(p_genre VARCHAR)
+              RETURNS BIGINT
+              LANGUAGE sql
+              AS $$
+                SELECT COUNT(*) FROM games WHERE LOWER(genre) = LOWER(p_genre);
+              $$;
